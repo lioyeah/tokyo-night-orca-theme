@@ -371,12 +371,13 @@ nav#sidebar .orca-button.solid.orca-sidebar-create-aliased-btn .ti.ti-plus {
     color: var(--tn-accent) !important;
     opacity: 0.96 !important;
     margin-right: 0.35em !important;
-    transform: scale(1);
+    transform: rotate(0deg);
     transform-origin: 50% 50%;
     backface-visibility: hidden;
     will-change: transform, text-shadow;
+    pointer-events: none !important;
     transition:
-        transform 0.22s ease-out,
+        transform 0.32s cubic-bezier(0.34, 1.4, 0.64, 1),
         text-shadow var(--tokyo-transition-fast),
         opacity var(--tokyo-transition-fast),
         color var(--tokyo-transition-fast) !important;
@@ -392,6 +393,7 @@ nav#sidebar .orca-button.solid.orca-sidebar-create-aliased-btn > :is(
     transform-origin: left center;
     backface-visibility: hidden;
     will-change: transform, text-shadow;
+    pointer-events: none !important;
     transition:
         transform 0.22s ease-out,
         text-shadow var(--tokyo-transition-fast),
@@ -401,7 +403,7 @@ nav#sidebar .orca-button.solid.orca-sidebar-create-aliased-btn > :is(
 nav#sidebar .orca-button.solid.orca-sidebar-create-aliased-btn:hover .ti.ti-plus {
     opacity: 1 !important;
     color: color-mix(in srgb, var(--tn-accent), var(--tn-accent-hover) 28%) !important;
-    transform: scale(1.1);
+    transform: rotate(90deg);
     text-shadow:
         0 0 8px rgb(from var(--tn-accent) r g b / 0.32),
         0 0 14px rgb(from var(--tn-accent) r g b / 0.2);
@@ -413,7 +415,6 @@ nav#sidebar .orca-button.solid.orca-sidebar-create-aliased-btn:hover > :is(
     span:not(.ti)
 ) {
     color: var(--tn-text-1) !important;
-    transform: scale(1.04);
     text-shadow:
         0 0 8px rgb(from var(--tn-accent) r g b / 0.26),
         0 0 16px rgb(from var(--tn-accent) r g b / 0.14);
