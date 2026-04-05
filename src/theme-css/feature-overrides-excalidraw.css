@@ -936,7 +936,6 @@
     )
     .orca-inline[data-type="b"] {
     display: inline-block;
-    color: var(--orca-color-primary-5) !important;
     font-weight: 700;
     transition:
         transform 0.2s cubic-bezier(0.5, 1.5, 0.5, 1),
